@@ -1,0 +1,147 @@
+.header-wrapper {
+  width: 100%;
+  border-bottom: 2px solid var(--primary-blue);
+}
+
+.top-bar {
+  background-color: #e5e5e5;
+  border-bottom: 1px solid #d1d1d1;
+}
+
+.brands-list {
+  font-size: 0.75rem;
+}
+
+.brands-list span {
+  padding: 0.5rem 1rem;
+  color: #555;
+  border-right: 1px solid #d1d1d1;
+  cursor: pointer;
+}
+
+.brands-list span:first-child {
+  border-left: 1px solid #d1d1d1;
+}
+
+.brand-active {
+  background: white;
+  color: var(--primary-blue) !important;
+  font-weight: 600;
+  border-top: 2px solid var(--primary-blue);
+  margin-top: -2px; /* Pull up to cover border */
+}
+
+.utility-bar {
+  background-color: #f1f2f4;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.main-header-inner {
+  padding: 1.5rem 1rem;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--text-dark);
+  position: relative;
+  display: inline-block;
+}
+
+.logo-text strong {
+  color: var(--primary-blue);
+}
+
+.logo-arrow {
+  color: var(--primary-blue);
+  font-weight: bold;
+  position: absolute;
+  top: 0;
+  right: -15px;
+  font-size: 1.2rem;
+}
+
+.search-section {
+  flex: 1;
+  max-width: 600px;
+  margin: 0 2rem;
+  border: 2px solid var(--primary-blue);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-btn {
+  border-radius: 0;
+  padding: 0.75rem 2rem;
+}
+
+.action-item {
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.action-item:hover {
+  color: var(--primary-blue);
+}
+
+.primary-nav {
+  margin-bottom: 0.5rem;
+}
+
+.nav-links li a {
+  color: var(--text-dark);
+  padding: 0.5rem 0;
+  display: block;
+}
+
+.nav-links li a:hover {
+  color: var(--primary-blue);
+  text-decoration: none;
+}
+
+.promo-link {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.promo-link:hover {
+  background-color: var(--primary-blue-hover);
+  color: white;
+  text-decoration: none;
+}
+
+.help-link {
+  color: var(--text-dark);
+  padding: 0.25rem 0;
+}
+
+.trust-bar {
+  border-top: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+  padding: 0.5rem 0;
+  background-color: #ffffff;
+}
+
+.stars-green {
+  color: #00b67a;
+  letter-spacing: 2px;
+}
+
+.trust-item {
+  border-right: 1px solid #eaeaea;
+  padding-right: 1.5rem;
+}
+.trust-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}

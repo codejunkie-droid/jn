@@ -1,0 +1,84 @@
+.site-footer {
+  background-color: white;
+  padding: 2rem 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.why-buy-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.why-item {
+  max-width: 300px;
+}
+
+.footer-banners {
+  margin: 2rem 0;
+}
+
+.award-banner {
+  background: linear-gradient(90deg, #4c1d95 0%, #d946ef 50%, #4c1d95 100%);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.clearpay-banner {
+  background-color: #b2fce4;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+.paypal-info {
+  margin-bottom: 2rem;
+}
+
+.footer-divider {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin-bottom: 2rem;
+}
+
+.footer-links-grid {
+  margin-bottom: 2rem;
+}
+
+.footer-col ul {
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.footer-col li:hover {
+  text-decoration: underline;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.text-green {
+  color: #00b67a;
+}
+
+.pay-icon {
+  border: 1px solid var(--border-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #555;
+  background-color: white;
+}

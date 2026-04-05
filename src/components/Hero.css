@@ -1,0 +1,76 @@
+.hero-section {
+  margin: 1rem auto;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #ff0f4a 0%, #ee002c 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 3rem;
+  color: white;
+}
+
+.hero-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="%23cc0022" opacity="0.5"/></svg>') no-repeat center left;
+  background-size: cover;
+  clip-path: polygon(0 0, 100% 0, 70% 100%, 0 100%);
+}
+
+.badge {
+  position: absolute;
+  top: 2rem;
+  left: 3rem;
+  background-color: #d1ff00;
+  color: #1a1a1a;
+  padding: 1rem;
+  font-weight: 800;
+  text-align: center;
+  border-radius: 4px;
+  line-height: 1.2;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+.hero-text-content {
+  text-align: right;
+  z-index: 10;
+  position: relative;
+}
+
+.hero-text-content h1 {
+  font-size: 5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-text-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.hero-btn {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 1.2rem;
+  padding: 0.75rem 2rem;
+}
+
+.hero-btn:hover {
+  background-color: white;
+  color: #ee002c;
+}
